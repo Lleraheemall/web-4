@@ -1,0 +1,4 @@
+DATABASE_URL="postgresql://postgres:123123@localhost:5432/user_management?schema=public"
+PORT=3001
+NODE_ENV=development
+CLIENT_ORIGIN=http://localhost:5173
